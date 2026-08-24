@@ -1,5 +1,3 @@
-Task-00/README.mdv
-
 Ubuntu Installation
 
-Installed ubuntu , didn't face any issues as i was cautious while installing
+Installed ubuntu , didn't face any issues as I was cautious while installing.
