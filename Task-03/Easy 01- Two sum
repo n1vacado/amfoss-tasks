@@ -1,6 +1,6 @@
 #You are given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.You may assume that each input would have exactly one solution, and you may not use the same element twice.You can return the answer in any order.
 
-I used two loops since we had to add the numbers in the list and its already mentioned tht we didnt have to use the same element twice and hence i used (i+1)
+I used nested loops since we had to add the numbers in the list and its already mentioned tht we didnt have to use the same element twice and hence i used (i+1)
 class Solution(object):
     def twoSum(self, nums, target):
         for i in range(len(nums)):
