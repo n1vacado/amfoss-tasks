@@ -1,0 +1,14 @@
+# Palindrome Number : Given an integer x, return true if x is a palindrome, and false otherwise.
+I converted the integer x to str first so as to reverse the string and chk the pallindrome condition
+
+class Solution(object):
+    def isPalindrome(self, x):
+        y=str(x)
+        if y==(y[::-1]):
+            return True
+        else:
+            return False
+        """
+        :type x: int
+        :rtype: bool
+        """
